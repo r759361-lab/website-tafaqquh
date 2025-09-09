@@ -1,0 +1,79 @@
+/* Root Colors */
+:root {
+  --primary-green: #7AC943;
+  --accent-gold: #FFD700;
+  --dark-gray: #333333;
+  --light-gray: #f9f9f9;
+  --white: #FFFFFF;
+}
+
+/* Body & Basic Rules */
+body {
+  color: var(--dark-gray);
+  background-color: var(--light-gray);
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--primary-green) !important;
+}
+.navbar-brand, .nav-link {
+  color: var(--white) !important;
+}
+.nav-link:hover {
+  color: var(--accent-gold) !important;
+}
+
+/* Hero Section */
+.hero {
+  background: url('../images/hero-bg.jpg') center/cover no-repeat;
+  padding: 120px 0;
+  color: var(--white);
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.25rem;
+}
+
+/* Section Heading */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--primary-green);
+  margin: 0.5rem auto 0;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.card-title {
+  color: var(--primary-green);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-green);
+  border-color: var(--primary-green);
+}
+.btn-primary:hover {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--dark-gray);
+}
